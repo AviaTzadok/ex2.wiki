@@ -1,0 +1,1 @@
+In this class, a deliberate and weighted graph was built that will be used by us to build the game, the functions in this class are: adding a vertex to the graph, adding a side (connection between vertices), deleting a side, and so on
