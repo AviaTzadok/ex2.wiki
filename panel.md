@@ -1,0 +1,1 @@
+In this class we will display the course of the game on the computer screen by updating the class at each stage of the game
